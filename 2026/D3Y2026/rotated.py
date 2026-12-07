@@ -1,8 +1,5 @@
 
-
-
 def main():
-    
     grids = []
     with open("./2026/D3Y2026/puzzle", "r") as sample : 
         grid = []
@@ -32,8 +29,5 @@ def main():
                     if (treeX+i, treeY-rotation) in aSet and (treeX+i+rotation, treeY+i-rotation) in aSet and (treeX+rotation, treeY+i) in aSet : 
                         nbSquare += 1
         print("nb squares rotated", nbSquare)
-
-
-
 
 main()
